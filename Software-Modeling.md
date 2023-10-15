@@ -2,11 +2,11 @@
 ## 9.1 Use Case and Sequential Model
 | Use Case Name | Register User |
 | --- | --- |
-| Summary | In order to get personalized or restricted information, place orders, or perform other specialized transactions, a new user must register a username and password. |
-| Basic Flow | 1. The use case starts when a user indicates they want to register. 2. The system requests a username and password. 3. The user enters a username and password. 4. The system checks that the username does not duplicate any existing registered usernames. 5. The system requests a name (*), street, city, state, zipcode(*), phone, and email address. Items marked by (*) are required. 6. The user enters the information. 7. The system determines the user's location and access level and stores all user information. 8. The system executes use case Register Preferences. 9. The system starts a login session and displays a welcome message based on the user's preferences. |
-| Alternative Flow | - Step 4: If the username duplicates an existing username, the system displays a message, and the use case goes back to step 2. - Step 5: If the user does not enter a required field, a message is displayed, and the use case repeats step 4. |
-| Extension Points | Register Preferences |
-| Preconditions | None |
-| Postconditions | The user can now obtain data and perform functions according to their registered access level. |
-| Business Rules | - A registered user's location is the SBE location nearest to their zip code. - Access levels are o 0: A user can access only data classification 0 o 1: The user can access data classification <= 1 o 2: The user can access data classification <= 2 The default access level is 0. |
+| Summary | To create a new account, the user must fill out a form with the required account details, including name, currency, and country. |
+| Basic Flow | 1. User initiates the account creation process. 2. System requests and collects user input for name, currency, and country. 3. User submits the form. 4. System initializes the account with a balance of 0. |
+| Alternative Flow | Step 3: If the user encounters an issue with the form, the system displays an error message and prompts the user to re-submit. |
+| Extension Points | None |
+| Preconditions | User has access to the account creation form and required fields are present. |
+| Business Rules | - Account currency is limited to € or $. - All accounts must be initialized with a balance of 0. |
+
 
