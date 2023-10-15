@@ -29,7 +29,7 @@ Testing Tasks to be Performed:
 ## 10.3 Documentation Plan:
 * Planned Documentation: The documentation plan includes the creation of GitHub Wiki that will be included in the infrastructure repository so that all of the project is correctly broken down and explained.
 * Documentation Schedule: Milestones for documentation development and testing are integrated into the project schedule, with assigned resources responsible for the timely completion of each documentation item.
-# 10.4 Delivery, Installation, and Acceptance:
+## 10.4 Delivery, Installation, and Acceptance:
 * Installation: The installation process will be performed by the customer's internal IT services, ensuring a smooth transition to the new software version.
 * Usability: Emphasis will be placed on ensuring the software's user-friendliness, with intuitive interfaces and clear instructions provided to facilitate user interactions.
 * Acceptance: The system's deployment into the production environment will be based on predefined acceptance criteria, ensuring that the software meets the stakeholders' requirements and expectations.
