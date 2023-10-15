@@ -8,5 +8,7 @@
 | Extension Points | None |
 | Preconditions | User has access to the account creation form and required fields are present. |
 | Business Rules | - Account currency is limited to € or $. - All accounts must be initialized with a balance of 0. |
+## 9.2 Class Model
+![class diagram](https://github.com/mmiranda222/ie-bank-infra/assets/102475436/66a18f5d-2342-4f51-8158-577d89da4f65)
 
 
