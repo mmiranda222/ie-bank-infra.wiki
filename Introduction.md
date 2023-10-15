@@ -11,4 +11,4 @@ The IE Bank Corp account management system is a software upgrade aimed at enhanc
 - [x] Add the country feature for accounts (front and backend)
 - [x] Write unit and functional tests on the build job of the backend repository.  (only for backend API)
 - [x] Deploy UAT environment
-- [] Deployed Azure app insights
+- [ ] Deployed Azure app insights
