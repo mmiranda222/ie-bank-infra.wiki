@@ -1,2 +1,0 @@
-# 2.0 Team Members
-The project involves the collaboration of the IT team at IE Bank Corp. Manuela Miranda is leading the team as the Project Manager, overseeing the development, design, implementation, and deployment of the upgraded account management system. The IT team is dedicated to ensuring a seamless transition to the enhanced system while maintaining the highest standards of data security and customer satisfaction.
